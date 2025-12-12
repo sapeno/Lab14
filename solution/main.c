@@ -25,7 +25,7 @@ void main() {
         int nLine = 0;
         int lineLen = 1;
         
-        while(printedElements < 16) {
+        while(printedElements < m.h * m.w) {
             for(;i < hg;){
                 printf("%d ", *Matrix_at(&m, i, j));
                 i++;
@@ -76,4 +76,5 @@ void main() {
         }  
         
         printf("\n");
+
 }
